@@ -106,7 +106,7 @@ function Pcb({ b, flip }: { b: Board; flip: boolean }) {
         <p>{b.desc}</p>
         <div className="facts">{b.facts.map(([n, l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}</div>
         <div className="tags">{b.stack.map((t) => <span key={t}>{t}</span>)}</div>
-        <p className="note">Designed and checked in KiCad (ERC and DRC clean). Not fabricated yet.</p>
+        <p className="note">Checked with KiCad ERC and DRC (0 errors). Not fabricated or tested on hardware yet.</p>
       </div>
     </div>
   );

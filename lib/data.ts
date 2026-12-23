@@ -174,4 +174,17 @@ export type Board = {
   views: { label: string; src: string; dark?: boolean }[];
 };
 
-export const PCBS: Board[] = [];
+export const PCBS: Board[] = [
+  {
+    name: "PostuRa wearable node, KiCad",
+    desc: "A circuit board for my PostuRa posture monitor: ESP32-C3 module, USB-C LiPo charging, 3.3 V regulator, connectors for an MPU-6050 IMU and two FSR insole sensors, and a vibration motor driver for posture alerts. The schematic and board are generated from a Python description and routed by an A* router I wrote, then checked with KiCad.",
+    facts: [["42", "parts on a 36 × 48 mm two-layer board"], ["0", "ERC and DRC errors, schematic and PCB in sync"], ["500 mA", "USB-C LiPo charging with an MCP73831"], ["A*", "auto-router written in Python, GND pours on both layers"]],
+    stack: ["KiCad 10", "Python", "ESP32-C3", "pcbnew API"],
+    views: [
+      { label: "3D top", src: "postura-top.jpg", dark: true },
+      { label: "3D angle", src: "postura-3d.jpg", dark: true },
+      { label: "Copper", src: "postura-copper.jpg", dark: true },
+      { label: "Schematic", src: "postura-sch.jpg" },
+    ],
+  },
+];
