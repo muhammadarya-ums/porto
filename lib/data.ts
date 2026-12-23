@@ -187,4 +187,15 @@ export const PCBS: Board[] = [
       { label: "Schematic", src: "postura-sch.jpg" },
     ],
   },
+  {
+    name: "Aquaponics controller, KiCad",
+    desc: "A controller board designed around the solar aquaponics system behind my Aquaponik Desa telemetry site: ESP32-WROOM-32E, 12 V input with reverse-polarity protection, inputs for water temperature, pH, TDS and a float switch, and two 12 V MOSFET outputs for the pump and an aerator. An INA219 measures pump current, so a stalled or dry-running pump shows up in the data.",
+    facts: [["54", "parts on a 72 × 56 mm two-layer board"], ["0", "ERC and DRC errors, schematic and PCB in sync"], ["12 V", "solar input, 5 V buck module and 3.3 V regulator"], ["1 mm", "pump traces, thin Kelvin traces to the 0.1 Ω shunt"]],
+    stack: ["KiCad 10", "Python", "ESP32", "INA219"],
+    views: [
+      { label: "3D top", src: "aquaponik-top.jpg", dark: true },
+      { label: "3D angle", src: "aquaponik-3d.jpg", dark: true },
+      { label: "Copper", src: "aquaponik-copper.jpg", dark: true },
+    ],
+  },
 ];
